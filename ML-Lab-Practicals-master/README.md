@@ -115,8 +115,8 @@ Each practical folder contains:
 ---
 
 ## Author
-Krushna Purane 
-(23030331245049)
+Shantanu Shelar
+(23030331245002)
 B.Tech – Computer Engineering
 
 ---
